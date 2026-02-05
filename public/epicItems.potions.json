@@ -1,0 +1,72 @@
+[
+    {
+        "_id": {
+            "$oid": "697fbb31219c1e64b0e6238e"
+        },
+        "name": "Poción de Fuego Infernal",
+        "description": "Otorga al usuario la capacidad de lanzar fuego durante 5 minutos.",
+        "ingredients": [
+            "escama de dragón",
+            "lava petrificada",
+            "polvo de rubí"
+        ],
+        "price": 250,
+        "type": "Ofensiva"
+    },
+    {
+        "_id": {
+            "$oid": "697fbb31219c1e64b0e6238f"
+        },
+        "name": "Elixir de Invisibilidad",
+        "description": "Vuelve invisible al que lo bebe por 10 minutos.",
+        "ingredients": [
+            "uña de quimera",
+            "hielo de luna",
+            "esencia de sombra"
+        ],
+        "price": 300,
+        "type": "Defensiva"
+    },
+    {
+        "_id": {
+            "$oid": "697fbb31219c1e64b0e62390"
+        },
+        "name": "Poción de Fuerza Titanesca",
+        "description": "Aumenta la fuerza del usuario al nivel de un titán por 1 hora.",
+        "ingredients": [
+            "raíz de mandrágora",
+            "sangre de gigante",
+            "polvo de meteorito"
+        ],
+        "price": 200,
+        "type": "Ofensiva"
+    },
+    {
+        "_id": {
+            "$oid": "697fbb31219c1e64b0e62391"
+        },
+        "name": "Elixir de Sanación Suprema",
+        "description": "Restaura por completo la salud y cura heridas graves instantáneamente.",
+        "ingredients": [
+            "lágrima de fénix",
+            "flor de luna",
+            "esencia de vida"
+        ],
+        "price": 275,
+        "type": "Curativa"
+    },
+    {
+        "_id": {
+            "$oid": "697fbb31219c1e64b0e62392"
+        },
+        "name": "Poción de Vuelo Celestial",
+        "description": "Permite al usuario volar durante 30 minutos con gran agilidad.",
+        "ingredients": [
+            "pluma de grifo",
+            "viento atrapado",
+            "néctar de nube"
+        ],
+        "price": 220,
+        "type": "Movilidad"
+    }
+]
